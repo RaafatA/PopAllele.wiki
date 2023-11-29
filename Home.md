@@ -1,15 +1,10 @@
-Input Sample: The data provided is a genotypic dataset that illustrates the distribution of DArT Markers across 7 distinct germlines.
-```bash 
-# existence  (+1) or absence (0) of an allele , (-) Missing point.
-#
+# PopAllele
+###PopAllele is a package that decode the genetic distribution of alleles within populations into QR codes
 
-MarkerName	A1	A2	A3	A4	A5	A6	A8
-wPt-668205	0	0	0	1	0	0	0
-wPt-7147	1	0	0	0	0	-	0	
-wPt-732616	1	1	0	0	0	0	0
-wPt-6005	0	0	0	-	0	0	0	
-wPt-734107	0	1	1	1	1	1	0	
-wPt-1924	0	0	0	0	0	0	0	
-wPt-669484	0	0	0	0	0	0	0	
-wPt-666537	0	-	0	0	1	0	0
+####Installing the package - conda
+```bash
+cd PopAllele
+conda env create -f environment.yml 
+conda activate PopAllele
 ```
+For documentation please refer to the wiki: https://github.com/RaafatA/PopAllele/wiki
